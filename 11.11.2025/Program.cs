@@ -10,7 +10,7 @@ namespace _11._11._2025
     {
         static void Main(string[] args)
         {
-            
+            fxddhfh
         }
     }
 }
